@@ -74,3 +74,11 @@ npm run dev
 - The repository no longer stores real secrets in tracked config.
 - Generated build output, local node modules, and environment files should stay untracked.
 - The frontend API base URL defaults to `http://localhost:5000/api`.
+
+## Application Preview
+
+### Authentication Flow
+<video src="https://github.com/dhruvTerminal/Resume-Sphere/raw/main/assets/videos/auth-flow.mp4" width="100%" controls="controls"></video>
+
+### Landing Page & Features
+<video src="https://github.com/dhruvTerminal/Resume-Sphere/raw/main/assets/videos/landing-page.mp4" width="100%" controls="controls"></video>
